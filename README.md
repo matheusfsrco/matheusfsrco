@@ -18,6 +18,12 @@ Based in Brazil Â· Advanced English
 | **Tools & DevOps** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D4?style=flat-square) |
 
 <!-- Professional Coding Activity: add after authorization and validation. -->
+
+## Professional Coding Activity
+<p align="center">
+<img src="./assets/professional-activity.svg" alt="Professional coding activity — aggregate statistics" width="100%" />
+</p>
+
 ## GitHub Activity
 
 <p align="center">
