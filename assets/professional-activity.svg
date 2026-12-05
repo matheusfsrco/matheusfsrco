@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="132" viewBox="0 0 880 132" role="img" aria-label="Professional coding activity pending authorized data">
+<rect x=".5" y=".5" width="879" height="131" rx="12" fill="#0D1117" stroke="#30363D"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<rect x="24" y="25" width="4" height="82" rx="2" fill="#58A6FF"/>
+<text x="44" y="48" fill="#58A6FF" font-size="21" font-weight="bold">Professional Coding Activity</text>
+<text x="44" y="75" fill="#E6EDF3" font-size="15">A dashboard for coding activity outside GitHub.</text>
+<text x="44" y="98" fill="#8B949E" font-size="13">Aggregate statistics pending authorization and validation.</text>
+</g></svg>
