@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="366" viewBox="0 0 880 366" role="img" aria-labelledby="title desc">
+<title id="title">Developer Focus</title>
+<desc id="desc">Backend Development: REST APIs, business logic and system integrations.; Full-Stack Development: Modern, responsive and maintainable web applications.; Database Engineering: Relational modeling, SQL and data migration.; Software Architecture: Design patterns, scalability and clean code.; DevOps &amp; Automation: Version control, CI/CD and workflow automation.; Artificial Intelligence: Exploring machine learning and intelligent agents.</desc>
+<g font-family="Segoe UI, Arial, sans-serif">
+<g transform="translate(1 1)">
+<rect x="0.5" y="0.5" width="429" height="115" rx="10" fill="#0D1117" stroke="#30363D"/>
+<rect x="18" y="21" width="48" height="48" rx="10" fill="#142740"/>
+<g transform="translate(28 31) scale(1.16)" fill="none" stroke="#58A6FF" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><path d="M6 6.5h.01M6 17.5h.01M10 6.5h8M10 17.5h8"/></g>
+<text x="82" y="37" font-size="19" font-weight="600" fill="#E6EDF3">Backend Development</text>
+<text x="82" y="63" font-size="15" fill="#9CAABD">REST APIs, business logic</text>
+<text x="82" y="84" font-size="15" fill="#9CAABD">and system integrations.</text>
+</g>
+<g transform="translate(449 1)">
+<rect x="0.5" y="0.5" width="429" height="115" rx="10" fill="#0D1117" stroke="#30363D"/>
+<rect x="18" y="21" width="48" height="48" rx="10" fill="#142740"/>
+<g transform="translate(28 31) scale(1.16)" fill="none" stroke="#58A6FF" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4M9 7l-3 3 3 3m6-6 3 3-3 3"/></g>
+<text x="82" y="37" font-size="19" font-weight="600" fill="#E6EDF3">Full-Stack Development</text>
+<text x="82" y="63" font-size="15" fill="#9CAABD">Modern, responsive and</text>
+<text x="82" y="84" font-size="15" fill="#9CAABD">maintainable web applications.</text>
+</g>
+<g transform="translate(1 125)">
+<rect x="0.5" y="0.5" width="429" height="115" rx="10" fill="#0D1117" stroke="#30363D"/>
+<rect x="18" y="21" width="48" height="48" rx="10" fill="#142740"/>
+<g transform="translate(28 31) scale(1.16)" fill="none" stroke="#58A6FF" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5M3 12c0 1.7 4 3 9 3s9-1.3 9-3"/></g>
+<text x="82" y="37" font-size="19" font-weight="600" fill="#E6EDF3">Database Engineering</text>
+<text x="82" y="63" font-size="15" fill="#9CAABD">Relational modeling, SQL</text>
+<text x="82" y="84" font-size="15" fill="#9CAABD">and data migration.</text>
+</g>
+<g transform="translate(449 125)">
+<rect x="0.5" y="0.5" width="429" height="115" rx="10" fill="#0D1117" stroke="#30363D"/>
+<rect x="18" y="21" width="48" height="48" rx="10" fill="#142740"/>
+<g transform="translate(28 31) scale(1.16)" fill="none" stroke="#58A6FF" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 10 5-10 5L2 7 12 2Zm-10 10 10 5 10-5M2 17l10 5 10-5"/></g>
+<text x="82" y="37" font-size="19" font-weight="600" fill="#E6EDF3">Software Architecture</text>
+<text x="82" y="63" font-size="15" fill="#9CAABD">Design patterns, scalability</text>
+<text x="82" y="84" font-size="15" fill="#9CAABD">and clean code.</text>
+</g>
+<g transform="translate(1 249)">
+<rect x="0.5" y="0.5" width="429" height="115" rx="10" fill="#0D1117" stroke="#30363D"/>
+<rect x="18" y="21" width="48" height="48" rx="10" fill="#142740"/>
+<g transform="translate(28 31) scale(1.16)" fill="none" stroke="#58A6FF" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="2" width="7" height="7" rx="1.5"/><rect x="14" y="15" width="7" height="7" rx="1.5"/><path d="M6.5 9v6a3.5 3.5 0 0 0 3.5 3.5h4M17.5 15V9a3.5 3.5 0 0 0-3.5-3.5h-4"/></g>
+<text x="82" y="37" font-size="19" font-weight="600" fill="#E6EDF3">DevOps &amp; Automation</text>
+<text x="82" y="63" font-size="15" fill="#9CAABD">Version control, CI/CD</text>
+<text x="82" y="84" font-size="15" fill="#9CAABD">and workflow automation.</text>
+</g>
+<g transform="translate(449 249)">
+<rect x="0.5" y="0.5" width="429" height="115" rx="10" fill="#0D1117" stroke="#30363D"/>
+<rect x="18" y="21" width="48" height="48" rx="10" fill="#142740"/>
+<g transform="translate(28 31) scale(1.16)" fill="none" stroke="#58A6FF" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></g>
+<text x="82" y="37" font-size="19" font-weight="600" fill="#E6EDF3">Artificial Intelligence</text>
+<text x="82" y="63" font-size="15" fill="#9CAABD">Exploring machine learning</text>
+<text x="82" y="84" font-size="15" fill="#9CAABD">and intelligent agents.</text>
+</g>
+</g>
+</svg>
