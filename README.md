@@ -55,6 +55,7 @@ I'm constantly expanding my knowledge in software architecture, artificial intel
 <img src="./assets/professional-activity.svg" alt="Professional coding activity — aggregate statistics" width="100%" />
 </p>
 -->
+
 ## GitHub Activity
 
 <p align="center">
