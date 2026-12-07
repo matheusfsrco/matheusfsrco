@@ -41,7 +41,13 @@ I'm constantly expanding my knowledge in software architecture, artificial intel
 | **Tools & DevOps** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D4?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) |
 | **Currently Learning** | ![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-7C3AED?style=flat-square) ![Machine Learning](https://img.shields.io/badge/Machine_Learning-0891B2?style=flat-square) |
 
+## Developer Focus
 
+<p align="center">
+  <img src="./assets/developer-focus.svg"
+       alt="Developer Focus"
+       width="100%" />
+</p>
 <!-- Professional Coding Activity: add after authorization and validation. -->
 <!--
 ## Professional Coding Activity
